@@ -1,0 +1,26 @@
+# Local course materials and historical retrieval experiments
+/examples/
+/plan_b/
+/.local-archive/
+
+# Environments and developer files
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Datasets, backbone weights, feature caches and new runs
+/data/
+/downloads/
+/ground_data/
+/ground_runs/
+/ground_reproduction/
+/runs/
+/cache/
+/outputs/
+/logs/

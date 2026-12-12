@@ -1,0 +1,106 @@
+{
+  "disjoint_images": 5607,
+  "splits": {
+    "train": [
+      2607,
+      18373,
+      25807
+    ],
+    "val": [
+      1500,
+      10834,
+      15194
+    ],
+    "testA": [
+      750,
+      5657,
+      8757
+    ],
+    "testB": [
+      750,
+      5095,
+      5589
+    ]
+  },
+  "checks": {
+    "metrics/testA/roi_mean_uniform_relative": {
+      "exact": 79.03482411172,
+      "iou50": 80.01885569500914,
+      "same_category_pair_both": 57.88230240549828,
+      "pairs": 13968
+    },
+    "metrics/testA/crop_tight_mean_relative": {
+      "exact": 81.93388721937423,
+      "iou50": 82.99452006363796,
+      "same_category_pair_both": 63.34478808705613,
+      "pairs": 13968
+    },
+    "metrics/testB/roi_mean_uniform_relative": {
+      "exact": 76.21851488387308,
+      "iou50": 78.35786719005561,
+      "same_category_pair_both": 51.779588924562994,
+      "pairs": 12147
+    },
+    "metrics/testB/crop_tight_mean_relative": {
+      "exact": 78.14851161269218,
+      "iou50": 80.34674517500818,
+      "same_category_pair_both": 53.85691940396806,
+      "pairs": 12147
+    },
+    "transfer/testA/roi_mean_uniform_relative": {
+      "exact": 62.195831877983466,
+      "iou50": 63.33682617301199,
+      "same_category_pair_both": 32.82069206571129,
+      "pairs": 14305
+    },
+    "transfer/testA/crop_tight_mean_relative": {
+      "exact": 68.69833507975318,
+      "iou50": 69.79857957853068,
+      "same_category_pair_both": 43.28090411278108,
+      "pairs": 14305
+    },
+    "transfer/testB/roi_mean_uniform_relative": {
+      "exact": 50.98520488170723,
+      "iou50": 52.61471330197041,
+      "same_category_pair_both": 19.4703003550523,
+      "pairs": 10421
+    },
+    "transfer/testB/crop_tight_mean_relative": {
+      "exact": 55.294197859139565,
+      "iou50": 57.33960591804732,
+      "same_category_pair_both": 24.652144707801554,
+      "pairs": 10421
+    }
+  },
+  "cases": [
+    {
+      "image": 9017,
+      "text": "bottom right donut",
+      "target": 3,
+      "appearance": 2,
+      "single": 3,
+      "tight": 3,
+      "seed": 42
+    },
+    {
+      "image": 119129,
+      "text": "chair with towel on it",
+      "target": 3,
+      "appearance": 2,
+      "single": 2,
+      "tight": 3,
+      "seed": 42
+    }
+  ],
+  "feature_seconds": {
+    "testA-tiles": 16.542679333593696,
+    "testA": 36.14512131921947,
+    "testB-tiles": 16.0056632948108,
+    "testB": 21.89258590200916,
+    "train-tiles": 54.1217886810191,
+    "train": 99.99625323107466,
+    "val-tiles": 32.457657645922154,
+    "val": 60.83803621213883
+  },
+  "fit_seconds": 160.1732101640664
+}

@@ -1,0 +1,2592 @@
+{
+  "gpu": "NVIDIA L40",
+  "images": 150,
+  "warmup": 12,
+  "mean_candidates": 9.4,
+  "summary": {
+    "roi_mean_uniform_relative": {
+      "mean_ms": 7.714883418132861,
+      "p50_ms": 7.711342768743634,
+      "p95_ms": 8.250956377014516,
+      "mean_inputs": 1.0,
+      "mean_vision_calls": 1.0,
+      "agreement_with_cache": 1.0
+    },
+    "roi_tile_mean_relative": {
+      "mean_ms": 18.956319894641638,
+      "p50_ms": 19.03032884001732,
+      "p95_ms": 21.01488634943962,
+      "mean_inputs": 5.0,
+      "mean_vision_calls": 1.0,
+      "agreement_with_cache": 1.0
+    },
+    "crop_tight_mean_relative": {
+      "mean_ms": 22.42128965444863,
+      "p50_ms": 18.925247946754098,
+      "p95_ms": 45.106408838182624,
+      "mean_inputs": 9.4,
+      "mean_vision_calls": 1.0,
+      "agreement_with_cache": 1.0
+    },
+    "crop_mean_relative": {
+      "mean_ms": 44.45854517010351,
+      "p50_ms": 37.821092177182436,
+      "p95_ms": 90.9934904891996,
+      "mean_inputs": 18.8,
+      "mean_vision_calls": 1.0066666666666666,
+      "agreement_with_cache": 1.0
+    }
+  },
+  "records": [
+    {
+      "image_id": 416355,
+      "query_index": 1,
+      "candidates": 10,
+      "ms": {
+        "crop_tight_mean_relative": 24.139353074133396,
+        "roi_tile_mean_relative": 19.080369733273983,
+        "crop_mean_relative": 46.60197673365474,
+        "roi_mean_uniform_relative": 7.725037634372711
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 529345,
+      "query_index": 0,
+      "candidates": 9,
+      "ms": {
+        "roi_tile_mean_relative": 20.598797127604485,
+        "crop_mean_relative": 46.916992869228125,
+        "roi_mean_uniform_relative": 8.134812116622925,
+        "crop_tight_mean_relative": 23.176301270723343
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 1298,
+      "query_index": 1,
+      "candidates": 4,
+      "ms": {
+        "crop_mean_relative": 22.17300096526742,
+        "roi_mean_uniform_relative": 7.561689242720604,
+        "roi_tile_mean_relative": 17.851860262453556,
+        "crop_tight_mean_relative": 11.28879003226757
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 1947,
+      "query_index": 3,
+      "candidates": 26,
+      "ms": {
+        "crop_mean_relative": 114.88482914865017,
+        "crop_tight_mean_relative": 55.72552513331175,
+        "roi_mean_uniform_relative": 7.439249195158482,
+        "roi_tile_mean_relative": 20.01699013635516
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 198042,
+      "query_index": 1,
+      "candidates": 16,
+      "ms": {
+        "crop_tight_mean_relative": 36.42777493223548,
+        "crop_mean_relative": 69.50535019859672,
+        "roi_tile_mean_relative": 19.858638290315866,
+        "roi_mean_uniform_relative": 7.62545969337225
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 121938,
+      "query_index": 4,
+      "candidates": 9,
+      "ms": {
+        "roi_tile_mean_relative": 18.733401782810688,
+        "roi_mean_uniform_relative": 7.778999861329794,
+        "crop_tight_mean_relative": 21.866651251912117,
+        "crop_mean_relative": 43.49263710901141
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 545832,
+      "query_index": 0,
+      "candidates": 5,
+      "ms": {
+        "roi_tile_mean_relative": 18.480832688510418,
+        "crop_mean_relative": 25.05687717348337,
+        "crop_tight_mean_relative": 12.725336011499166,
+        "roi_mean_uniform_relative": 7.765306159853935
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 210848,
+      "query_index": 1,
+      "candidates": 13,
+      "ms": {
+        "roi_mean_uniform_relative": 8.049563970416784,
+        "roi_tile_mean_relative": 20.26635268703103,
+        "crop_mean_relative": 58.373839128762484,
+        "crop_tight_mean_relative": 29.795951675623655
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 104304,
+      "query_index": 0,
+      "candidates": 3,
+      "ms": {
+        "crop_mean_relative": 18.157843966037035,
+        "crop_tight_mean_relative": 10.504202917218208,
+        "roi_tile_mean_relative": 18.53219885379076,
+        "roi_mean_uniform_relative": 8.071924094110727
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 144832,
+      "query_index": 4,
+      "candidates": 5,
+      "ms": {
+        "roi_tile_mean_relative": 19.242664333432913,
+        "crop_tight_mean_relative": 12.190577574074268,
+        "roi_mean_uniform_relative": 7.754548918455839,
+        "crop_mean_relative": 23.63920584321022
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 509555,
+      "query_index": 0,
+      "candidates": 13,
+      "ms": {
+        "roi_mean_uniform_relative": 7.836359087377787,
+        "roi_tile_mean_relative": 18.389889039099216,
+        "crop_tight_mean_relative": 29.957545921206474,
+        "crop_mean_relative": 59.68522885814309
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 104277,
+      "query_index": 8,
+      "candidates": 39,
+      "ms": {
+        "crop_tight_mean_relative": 82.94165693223476,
+        "roi_tile_mean_relative": 19.9445360340178,
+        "crop_mean_relative": 181.44564470276237,
+        "roi_mean_uniform_relative": 7.914532907307148
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 45840,
+      "query_index": 0,
+      "candidates": 3,
+      "ms": {
+        "crop_tight_mean_relative": 10.15583798289299,
+        "roi_tile_mean_relative": 16.760122030973434,
+        "crop_mean_relative": 17.665207851678133,
+        "roi_mean_uniform_relative": 7.546398788690567
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 56677,
+      "query_index": 3,
+      "candidates": 11,
+      "ms": {
+        "crop_tight_mean_relative": 26.495645288378,
+        "roi_mean_uniform_relative": 7.454329170286655,
+        "crop_mean_relative": 51.88071588054299,
+        "roi_tile_mean_relative": 19.956042990088463
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 15554,
+      "query_index": 0,
+      "candidates": 11,
+      "ms": {
+        "roi_mean_uniform_relative": 7.662083953619003,
+        "roi_tile_mean_relative": 18.977363128215075,
+        "crop_mean_relative": 50.79615022987127,
+        "crop_tight_mean_relative": 25.27835499495268
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 109088,
+      "query_index": 1,
+      "candidates": 5,
+      "ms": {
+        "crop_tight_mean_relative": 12.913481798022985,
+        "roi_tile_mean_relative": 17.011642921715975,
+        "roi_mean_uniform_relative": 7.585068233311176,
+        "crop_mean_relative": 24.9067647382617
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 35844,
+      "query_index": 5,
+      "candidates": 13,
+      "ms": {
+        "roi_mean_uniform_relative": 7.8322808258235455,
+        "crop_mean_relative": 57.10808513686061,
+        "crop_tight_mean_relative": 29.066467192023993,
+        "roi_tile_mean_relative": 20.40211297571659
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 157424,
+      "query_index": 3,
+      "candidates": 6,
+      "ms": {
+        "roi_tile_mean_relative": 19.727750215679407,
+        "crop_tight_mean_relative": 15.043528284877539,
+        "roi_mean_uniform_relative": 7.546843029558659,
+        "crop_mean_relative": 30.240477994084358
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 279882,
+      "query_index": 5,
+      "candidates": 26,
+      "ms": {
+        "crop_tight_mean_relative": 53.823945578187704,
+        "crop_mean_relative": 112.57406696677208,
+        "roi_mean_uniform_relative": 8.559479843825102,
+        "roi_tile_mean_relative": 21.393570117652416
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 66637,
+      "query_index": 3,
+      "candidates": 17,
+      "ms": {
+        "crop_tight_mean_relative": 40.49711115658283,
+        "crop_mean_relative": 81.99332607910037,
+        "roi_mean_uniform_relative": 8.099294733256102,
+        "roi_tile_mean_relative": 20.792155992239714
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 194550,
+      "query_index": 0,
+      "candidates": 5,
+      "ms": {
+        "roi_mean_uniform_relative": 7.606490049511194,
+        "crop_tight_mean_relative": 13.421106617897749,
+        "crop_mean_relative": 25.702829007059336,
+        "roi_tile_mean_relative": 17.787069082260132
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 547348,
+      "query_index": 3,
+      "candidates": 7,
+      "ms": {
+        "roi_mean_uniform_relative": 7.549060042947531,
+        "crop_tight_mean_relative": 17.217001877725124,
+        "crop_mean_relative": 34.68470415100455,
+        "roi_tile_mean_relative": 18.742560874670744
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 210252,
+      "query_index": 3,
+      "candidates": 5,
+      "ms": {
+        "roi_tile_mean_relative": 17.781191039830446,
+        "roi_mean_uniform_relative": 7.5087640434503555,
+        "crop_mean_relative": 24.873793125152588,
+        "crop_tight_mean_relative": 12.85033905878663
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 551197,
+      "query_index": 1,
+      "candidates": 10,
+      "ms": {
+        "crop_tight_mean_relative": 21.77364705130458,
+        "roi_tile_mean_relative": 18.04292108863592,
+        "crop_mean_relative": 42.95660275965929,
+        "roi_mean_uniform_relative": 7.325415965169668
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 580008,
+      "query_index": 7,
+      "candidates": 13,
+      "ms": {
+        "roi_mean_uniform_relative": 7.485046982765198,
+        "crop_mean_relative": 56.19139922782779,
+        "crop_tight_mean_relative": 28.656923212110996,
+        "roi_tile_mean_relative": 19.853857811540365
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 444692,
+      "query_index": 2,
+      "candidates": 12,
+      "ms": {
+        "crop_mean_relative": 53.13581274822354,
+        "roi_mean_uniform_relative": 7.633996196091175,
+        "crop_tight_mean_relative": 26.747928000986576,
+        "roi_tile_mean_relative": 19.655163399875164
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 323108,
+      "query_index": 5,
+      "candidates": 4,
+      "ms": {
+        "crop_mean_relative": 21.197949070483446,
+        "roi_tile_mean_relative": 16.93223975598812,
+        "roi_mean_uniform_relative": 7.211935240775347,
+        "crop_tight_mean_relative": 11.178913991898298
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 99727,
+      "query_index": 2,
+      "candidates": 19,
+      "ms": {
+        "crop_tight_mean_relative": 40.50353216007352,
+        "crop_mean_relative": 81.65678475052118,
+        "roi_mean_uniform_relative": 7.7116833999753,
+        "roi_tile_mean_relative": 18.495383206754923
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 446670,
+      "query_index": 0,
+      "candidates": 19,
+      "ms": {
+        "roi_mean_uniform_relative": 8.594535756856203,
+        "crop_tight_mean_relative": 41.24822420999408,
+        "roi_tile_mean_relative": 20.55427525192499,
+        "crop_mean_relative": 83.44185119494796
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 246084,
+      "query_index": 0,
+      "candidates": 6,
+      "ms": {
+        "crop_mean_relative": 30.043052975088358,
+        "crop_tight_mean_relative": 15.010165981948376,
+        "roi_mean_uniform_relative": 7.115836720913649,
+        "roi_tile_mean_relative": 17.014769837260246
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 332905,
+      "query_index": 2,
+      "candidates": 4,
+      "ms": {
+        "crop_tight_mean_relative": 11.826131958514452,
+        "roi_mean_uniform_relative": 7.060203235596418,
+        "crop_mean_relative": 22.392280865460634,
+        "roi_tile_mean_relative": 14.710791874676943
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 564228,
+      "query_index": 0,
+      "candidates": 7,
+      "ms": {
+        "crop_tight_mean_relative": 16.452293377369642,
+        "crop_mean_relative": 32.84836607053876,
+        "roi_tile_mean_relative": 19.226300064474344,
+        "roi_mean_uniform_relative": 7.694794330745935
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 339499,
+      "query_index": 8,
+      "candidates": 9,
+      "ms": {
+        "crop_tight_mean_relative": 20.55064309388399,
+        "roi_mean_uniform_relative": 7.728260941803455,
+        "roi_tile_mean_relative": 19.27241589874029,
+        "crop_mean_relative": 40.707719046622515
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 214001,
+      "query_index": 4,
+      "candidates": 11,
+      "ms": {
+        "roi_tile_mean_relative": 19.489292055368423,
+        "roi_mean_uniform_relative": 7.861725986003876,
+        "crop_mean_relative": 54.953266866505146,
+        "crop_tight_mean_relative": 27.767030987888575
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 243717,
+      "query_index": 5,
+      "candidates": 2,
+      "ms": {
+        "roi_tile_mean_relative": 18.411888740956783,
+        "roi_mean_uniform_relative": 7.968327030539513,
+        "crop_mean_relative": 13.337425887584686,
+        "crop_tight_mean_relative": 8.59712203964591
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 359868,
+      "query_index": 3,
+      "candidates": 13,
+      "ms": {
+        "roi_tile_mean_relative": 21.238014101982117,
+        "crop_mean_relative": 60.40380336344242,
+        "crop_tight_mean_relative": 30.4295108653605,
+        "roi_mean_uniform_relative": 7.97215523198247
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 289482,
+      "query_index": 7,
+      "candidates": 17,
+      "ms": {
+        "roi_tile_mean_relative": 19.735726062208414,
+        "roi_mean_uniform_relative": 7.50880828127265,
+        "crop_mean_relative": 80.41370892897248,
+        "crop_tight_mean_relative": 41.636076755821705
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 261503,
+      "query_index": 3,
+      "candidates": 5,
+      "ms": {
+        "roi_tile_mean_relative": 19.81661096215248,
+        "crop_mean_relative": 24.46615230292082,
+        "crop_tight_mean_relative": 12.483407743275166,
+        "roi_mean_uniform_relative": 7.723337039351463
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 204680,
+      "query_index": 1,
+      "candidates": 16,
+      "ms": {
+        "roi_tile_mean_relative": 16.208093147724867,
+        "crop_tight_mean_relative": 35.30572773888707,
+        "crop_mean_relative": 70.11750200763345,
+        "roi_mean_uniform_relative": 7.282605394721031
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 521064,
+      "query_index": 0,
+      "candidates": 8,
+      "ms": {
+        "crop_tight_mean_relative": 20.56198986247182,
+        "roi_tile_mean_relative": 20.403604954481125,
+        "roi_mean_uniform_relative": 7.748426869511604,
+        "crop_mean_relative": 39.33072974905372
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 243823,
+      "query_index": 3,
+      "candidates": 2,
+      "ms": {
+        "crop_tight_mean_relative": 7.636314257979393,
+        "roi_mean_uniform_relative": 7.105174940079451,
+        "roi_tile_mean_relative": 16.634867060929537,
+        "crop_mean_relative": 11.09061622992158
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 238713,
+      "query_index": 5,
+      "candidates": 4,
+      "ms": {
+        "crop_mean_relative": 23.086820729076862,
+        "crop_tight_mean_relative": 11.879450641572475,
+        "roi_mean_uniform_relative": 7.482985034584999,
+        "roi_tile_mean_relative": 15.872873831540346
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 417220,
+      "query_index": 0,
+      "candidates": 19,
+      "ms": {
+        "roi_tile_mean_relative": 19.29698185995221,
+        "crop_mean_relative": 86.17272414267063,
+        "crop_tight_mean_relative": 42.72961802780628,
+        "roi_mean_uniform_relative": 7.726693991571665
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 577583,
+      "query_index": 0,
+      "candidates": 4,
+      "ms": {
+        "crop_tight_mean_relative": 11.398164089769125,
+        "crop_mean_relative": 21.978818345814943,
+        "roi_mean_uniform_relative": 7.4593499302864075,
+        "roi_tile_mean_relative": 17.616624012589455
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 535101,
+      "query_index": 7,
+      "candidates": 7,
+      "ms": {
+        "roi_tile_mean_relative": 18.276361282914877,
+        "roi_mean_uniform_relative": 7.707561831921339,
+        "crop_mean_relative": 36.83516709133983,
+        "crop_tight_mean_relative": 17.919379752129316
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 402041,
+      "query_index": 7,
+      "candidates": 18,
+      "ms": {
+        "crop_mean_relative": 78.24583817273378,
+        "roi_mean_uniform_relative": 7.393750827759504,
+        "roi_tile_mean_relative": 19.582170993089676,
+        "crop_tight_mean_relative": 38.99793978780508
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 47451,
+      "query_index": 2,
+      "candidates": 4,
+      "ms": {
+        "roi_mean_uniform_relative": 7.473166100680828,
+        "crop_tight_mean_relative": 10.82124188542366,
+        "roi_tile_mean_relative": 17.88683934137225,
+        "crop_mean_relative": 20.346642937511206
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 542160,
+      "query_index": 7,
+      "candidates": 6,
+      "ms": {
+        "crop_tight_mean_relative": 14.972337987273932,
+        "roi_tile_mean_relative": 17.70628709346056,
+        "crop_mean_relative": 29.365566093474627,
+        "roi_mean_uniform_relative": 7.501299027353525
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 53601,
+      "query_index": 4,
+      "candidates": 4,
+      "ms": {
+        "roi_mean_uniform_relative": 8.473764639347792,
+        "crop_tight_mean_relative": 11.554081924259663,
+        "roi_tile_mean_relative": 18.255725968629122,
+        "crop_mean_relative": 22.092231083661318
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 302885,
+      "query_index": 2,
+      "candidates": 14,
+      "ms": {
+        "roi_mean_uniform_relative": 7.226342335343361,
+        "crop_mean_relative": 63.19599784910679,
+        "crop_tight_mean_relative": 32.1976556442678,
+        "roi_tile_mean_relative": 19.716341979801655
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 580374,
+      "query_index": 0,
+      "candidates": 8,
+      "ms": {
+        "roi_mean_uniform_relative": 7.823679130524397,
+        "roi_tile_mean_relative": 19.190554972738028,
+        "crop_tight_mean_relative": 20.069364923983812,
+        "crop_mean_relative": 39.520847145468
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 292116,
+      "query_index": 0,
+      "candidates": 8,
+      "ms": {
+        "roi_mean_uniform_relative": 8.217820897698402,
+        "crop_tight_mean_relative": 19.72978003323078,
+        "roi_tile_mean_relative": 18.030995037406683,
+        "crop_mean_relative": 37.64799702912569
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 85939,
+      "query_index": 4,
+      "candidates": 4,
+      "ms": {
+        "roi_tile_mean_relative": 18.980287946760654,
+        "roi_mean_uniform_relative": 7.757247891277075,
+        "crop_tight_mean_relative": 11.44331181421876,
+        "crop_mean_relative": 22.079929243773222
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 386934,
+      "query_index": 2,
+      "candidates": 3,
+      "ms": {
+        "crop_mean_relative": 16.47472893819213,
+        "roi_tile_mean_relative": 17.132579814642668,
+        "crop_tight_mean_relative": 9.328338783234358,
+        "roi_mean_uniform_relative": 7.677178829908371
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 567964,
+      "query_index": 3,
+      "candidates": 5,
+      "ms": {
+        "crop_mean_relative": 29.961668886244297,
+        "roi_mean_uniform_relative": 8.013853803277016,
+        "crop_tight_mean_relative": 15.006014611572027,
+        "roi_tile_mean_relative": 19.331749062985182
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 340971,
+      "query_index": 1,
+      "candidates": 9,
+      "ms": {
+        "crop_mean_relative": 40.996248833835125,
+        "roi_tile_mean_relative": 20.172487013041973,
+        "roi_mean_uniform_relative": 7.726039737462997,
+        "crop_tight_mean_relative": 20.556802861392498
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 311808,
+      "query_index": 8,
+      "candidates": 7,
+      "ms": {
+        "crop_mean_relative": 33.79632020369172,
+        "roi_tile_mean_relative": 18.305107951164246,
+        "crop_tight_mean_relative": 16.945932060480118,
+        "roi_mean_uniform_relative": 7.711002137511969
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 148129,
+      "query_index": 0,
+      "candidates": 12,
+      "ms": {
+        "crop_mean_relative": 52.70886607468128,
+        "roi_mean_uniform_relative": 7.938541937619448,
+        "crop_tight_mean_relative": 27.429682202637196,
+        "roi_tile_mean_relative": 20.44445602223277
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 450735,
+      "query_index": 6,
+      "candidates": 10,
+      "ms": {
+        "crop_mean_relative": 47.377767972648144,
+        "crop_tight_mean_relative": 23.825361393392086,
+        "roi_mean_uniform_relative": 7.663234136998653,
+        "roi_tile_mean_relative": 20.16783319413662
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 348302,
+      "query_index": 4,
+      "candidates": 15,
+      "ms": {
+        "roi_tile_mean_relative": 20.41674079373479,
+        "crop_tight_mean_relative": 34.36071192845702,
+        "roi_mean_uniform_relative": 7.708669640123844,
+        "crop_mean_relative": 68.87097889557481
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 332135,
+      "query_index": 2,
+      "candidates": 13,
+      "ms": {
+        "crop_mean_relative": 62.17082776129246,
+        "roi_mean_uniform_relative": 7.819565013051033,
+        "crop_tight_mean_relative": 31.629739329218864,
+        "roi_tile_mean_relative": 19.604765810072422
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 252277,
+      "query_index": 0,
+      "candidates": 3,
+      "ms": {
+        "roi_tile_mean_relative": 17.671591136604548,
+        "crop_tight_mean_relative": 9.446209762245417,
+        "crop_mean_relative": 16.898519825190306,
+        "roi_mean_uniform_relative": 7.391642779111862
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 485014,
+      "query_index": 9,
+      "candidates": 6,
+      "ms": {
+        "crop_mean_relative": 32.012812327593565,
+        "roi_tile_mean_relative": 19.23128915950656,
+        "crop_tight_mean_relative": 15.818997286260128,
+        "roi_mean_uniform_relative": 7.673830725252628
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 272194,
+      "query_index": 4,
+      "candidates": 15,
+      "ms": {
+        "roi_tile_mean_relative": 19.66860704123974,
+        "crop_mean_relative": 69.55415708944201,
+        "crop_tight_mean_relative": 35.55171890184283,
+        "roi_mean_uniform_relative": 7.534458767622709
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 359339,
+      "query_index": 2,
+      "candidates": 8,
+      "ms": {
+        "roi_mean_uniform_relative": 7.7454629354178905,
+        "roi_tile_mean_relative": 20.265091210603714,
+        "crop_tight_mean_relative": 19.35871923342347,
+        "crop_mean_relative": 37.755927070975304
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 522462,
+      "query_index": 1,
+      "candidates": 5,
+      "ms": {
+        "roi_mean_uniform_relative": 7.775960024446249,
+        "crop_mean_relative": 27.266049291938543,
+        "crop_tight_mean_relative": 13.867889065295458,
+        "roi_tile_mean_relative": 18.241718411445618
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 68812,
+      "query_index": 4,
+      "candidates": 11,
+      "ms": {
+        "roi_tile_mean_relative": 18.687615636736155,
+        "roi_mean_uniform_relative": 7.516627199947834,
+        "crop_mean_relative": 49.93451200425625,
+        "crop_tight_mean_relative": 25.515322107821703
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 163266,
+      "query_index": 3,
+      "candidates": 6,
+      "ms": {
+        "roi_mean_uniform_relative": 7.963540963828564,
+        "roi_tile_mean_relative": 19.324801862239838,
+        "crop_mean_relative": 28.146231081336737,
+        "crop_tight_mean_relative": 14.42208094522357
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 426551,
+      "query_index": 2,
+      "candidates": 8,
+      "ms": {
+        "roi_mean_uniform_relative": 8.278067223727703,
+        "crop_mean_relative": 38.74543588608503,
+        "roi_tile_mean_relative": 20.622248761355877,
+        "crop_tight_mean_relative": 19.497042056173086
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 385837,
+      "query_index": 5,
+      "candidates": 20,
+      "ms": {
+        "roi_tile_mean_relative": 19.9813200160861,
+        "crop_mean_relative": 86.05879498645663,
+        "crop_tight_mean_relative": 43.026157189160585,
+        "roi_mean_uniform_relative": 7.861663121730089
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 266600,
+      "query_index": 2,
+      "candidates": 11,
+      "ms": {
+        "crop_tight_mean_relative": 26.14091569557786,
+        "crop_mean_relative": 51.35391931980848,
+        "roi_tile_mean_relative": 18.84788926690817,
+        "roi_mean_uniform_relative": 7.747224066406488
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 307745,
+      "query_index": 4,
+      "candidates": 2,
+      "ms": {
+        "crop_tight_mean_relative": 7.4072061106562614,
+        "crop_mean_relative": 10.89315116405487,
+        "roi_mean_uniform_relative": 8.129287976771593,
+        "roi_tile_mean_relative": 19.389759749174118
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 248221,
+      "query_index": 1,
+      "candidates": 8,
+      "ms": {
+        "roi_tile_mean_relative": 18.363394774496555,
+        "crop_mean_relative": 36.5457721054554,
+        "crop_tight_mean_relative": 18.74759281054139,
+        "roi_mean_uniform_relative": 8.06439807638526
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 409653,
+      "query_index": 3,
+      "candidates": 20,
+      "ms": {
+        "roi_tile_mean_relative": 20.208307076245546,
+        "crop_tight_mean_relative": 41.884907986968756,
+        "roi_mean_uniform_relative": 7.9107326455414295,
+        "crop_mean_relative": 84.78265488520265
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 87554,
+      "query_index": 0,
+      "candidates": 9,
+      "ms": {
+        "crop_tight_mean_relative": 21.989837288856506,
+        "roi_tile_mean_relative": 21.05969935655594,
+        "roi_mean_uniform_relative": 7.89029523730278,
+        "crop_mean_relative": 40.1528337970376
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 149961,
+      "query_index": 0,
+      "candidates": 16,
+      "ms": {
+        "crop_mean_relative": 69.17008105665445,
+        "crop_tight_mean_relative": 35.0687000900507,
+        "roi_mean_uniform_relative": 7.731825113296509,
+        "roi_tile_mean_relative": 19.44761909544468
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 248733,
+      "query_index": 0,
+      "candidates": 3,
+      "ms": {
+        "crop_mean_relative": 16.49170881137252,
+        "roi_mean_uniform_relative": 7.710961624979973,
+        "roi_tile_mean_relative": 17.300859093666077,
+        "crop_tight_mean_relative": 9.286710061132908
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 446565,
+      "query_index": 0,
+      "candidates": 3,
+      "ms": {
+        "roi_tile_mean_relative": 19.207237754017115,
+        "crop_tight_mean_relative": 8.817868772894144,
+        "crop_mean_relative": 15.463142190128565,
+        "roi_mean_uniform_relative": 7.703165989369154
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 450162,
+      "query_index": 2,
+      "candidates": 7,
+      "ms": {
+        "crop_tight_mean_relative": 17.27020600810647,
+        "crop_mean_relative": 34.2130484059453,
+        "roi_tile_mean_relative": 17.733301036059856,
+        "roi_mean_uniform_relative": 7.536373101174831
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 402668,
+      "query_index": 1,
+      "candidates": 18,
+      "ms": {
+        "roi_mean_uniform_relative": 7.58802704513073,
+        "roi_tile_mean_relative": 18.87811068445444,
+        "crop_mean_relative": 79.90998681634665,
+        "crop_tight_mean_relative": 39.980615954846144
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 217799,
+      "query_index": 1,
+      "candidates": 2,
+      "ms": {
+        "crop_tight_mean_relative": 8.319720160216093,
+        "roi_mean_uniform_relative": 7.520315703004599,
+        "roi_tile_mean_relative": 15.919378958642483,
+        "crop_mean_relative": 13.414181768894196
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 383512,
+      "query_index": 1,
+      "candidates": 5,
+      "ms": {
+        "crop_tight_mean_relative": 11.709227226674557,
+        "roi_tile_mean_relative": 18.296606373041868,
+        "roi_mean_uniform_relative": 7.718804758042097,
+        "crop_mean_relative": 22.62955531477928
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 226348,
+      "query_index": 5,
+      "candidates": 9,
+      "ms": {
+        "roi_tile_mean_relative": 19.253110978752375,
+        "roi_mean_uniform_relative": 7.745961658656597,
+        "crop_tight_mean_relative": 22.558105178177357,
+        "crop_mean_relative": 44.974160846322775
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 356374,
+      "query_index": 1,
+      "candidates": 5,
+      "ms": {
+        "roi_tile_mean_relative": 19.321120344102383,
+        "roi_mean_uniform_relative": 7.736322935670614,
+        "crop_mean_relative": 26.82304009795189,
+        "crop_tight_mean_relative": 13.66863725706935
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 371486,
+      "query_index": 5,
+      "candidates": 10,
+      "ms": {
+        "roi_tile_mean_relative": 18.864085897803307,
+        "crop_mean_relative": 46.03393096476793,
+        "crop_tight_mean_relative": 23.32576783373952,
+        "roi_mean_uniform_relative": 7.164816837757826
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 233153,
+      "query_index": 5,
+      "candidates": 3,
+      "ms": {
+        "roi_tile_mean_relative": 18.267808947712183,
+        "roi_mean_uniform_relative": 8.089529816061258,
+        "crop_tight_mean_relative": 10.902170091867447,
+        "crop_mean_relative": 19.985715858638287
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 297266,
+      "query_index": 11,
+      "candidates": 14,
+      "ms": {
+        "roi_tile_mean_relative": 19.70150414854288,
+        "crop_mean_relative": 67.68170790746808,
+        "crop_tight_mean_relative": 33.36379490792751,
+        "roi_mean_uniform_relative": 7.506249938160181
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 549184,
+      "query_index": 5,
+      "candidates": 9,
+      "ms": {
+        "crop_mean_relative": 40.777856949716806,
+        "roi_mean_uniform_relative": 7.273355964571238,
+        "crop_tight_mean_relative": 20.601811353117228,
+        "roi_tile_mean_relative": 17.27468380704522
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 252937,
+      "query_index": 1,
+      "candidates": 5,
+      "ms": {
+        "crop_mean_relative": 24.308572988957167,
+        "roi_tile_mean_relative": 17.380656208842993,
+        "roi_mean_uniform_relative": 7.695460692048073,
+        "crop_tight_mean_relative": 12.435531243681908
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 114786,
+      "query_index": 0,
+      "candidates": 6,
+      "ms": {
+        "roi_mean_uniform_relative": 7.959953043609858,
+        "roi_tile_mean_relative": 20.27974696829915,
+        "crop_tight_mean_relative": 16.262431163340807,
+        "crop_mean_relative": 32.44640678167343
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 421208,
+      "query_index": 0,
+      "candidates": 2,
+      "ms": {
+        "roi_tile_mean_relative": 16.641924157738686,
+        "crop_mean_relative": 13.536063954234123,
+        "roi_mean_uniform_relative": 7.815717253834009,
+        "crop_tight_mean_relative": 8.429172914475203
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 328918,
+      "query_index": 3,
+      "candidates": 6,
+      "ms": {
+        "roi_mean_uniform_relative": 7.171042263507843,
+        "crop_mean_relative": 30.511589255183935,
+        "crop_tight_mean_relative": 15.773121267557144,
+        "roi_tile_mean_relative": 16.830979846417904
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 422064,
+      "query_index": 2,
+      "candidates": 10,
+      "ms": {
+        "roi_tile_mean_relative": 20.12526197358966,
+        "crop_tight_mean_relative": 24.148031137883663,
+        "roi_mean_uniform_relative": 7.718205917626619,
+        "crop_mean_relative": 48.500195145606995
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 430731,
+      "query_index": 2,
+      "candidates": 15,
+      "ms": {
+        "roi_mean_uniform_relative": 7.749597076326609,
+        "crop_mean_relative": 66.3007777184248,
+        "crop_tight_mean_relative": 32.32524311169982,
+        "roi_tile_mean_relative": 20.340630784630775
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 561028,
+      "query_index": 0,
+      "candidates": 3,
+      "ms": {
+        "roi_tile_mean_relative": 18.267699982970953,
+        "crop_tight_mean_relative": 9.05029196292162,
+        "crop_mean_relative": 16.226510982960463,
+        "roi_mean_uniform_relative": 7.722180336713791
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 325494,
+      "query_index": 1,
+      "candidates": 5,
+      "ms": {
+        "crop_mean_relative": 23.85858539491892,
+        "crop_tight_mean_relative": 12.190274894237518,
+        "roi_mean_uniform_relative": 7.728572003543377,
+        "roi_tile_mean_relative": 18.263667821884155
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 323149,
+      "query_index": 7,
+      "candidates": 5,
+      "ms": {
+        "crop_tight_mean_relative": 13.415561057627201,
+        "roi_mean_uniform_relative": 7.72068602964282,
+        "crop_mean_relative": 26.806225068867207,
+        "roi_tile_mean_relative": 18.299937713891268
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 438331,
+      "query_index": 7,
+      "candidates": 10,
+      "ms": {
+        "crop_mean_relative": 47.5090048275888,
+        "roi_mean_uniform_relative": 7.511212024837732,
+        "crop_tight_mean_relative": 23.433547001332045,
+        "roi_tile_mean_relative": 19.723068922758102
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 327843,
+      "query_index": 5,
+      "candidates": 9,
+      "ms": {
+        "crop_mean_relative": 42.938701808452606,
+        "crop_tight_mean_relative": 21.50370506569743,
+        "roi_mean_uniform_relative": 7.815163116902113,
+        "roi_tile_mean_relative": 19.413938745856285
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 442542,
+      "query_index": 3,
+      "candidates": 9,
+      "ms": {
+        "roi_mean_uniform_relative": 7.567679975181818,
+        "crop_mean_relative": 37.929522804915905,
+        "crop_tight_mean_relative": 19.44822585210204,
+        "roi_tile_mean_relative": 19.661796744912863
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 199841,
+      "query_index": 0,
+      "candidates": 19,
+      "ms": {
+        "roi_tile_mean_relative": 20.291528198868036,
+        "crop_tight_mean_relative": 41.306997649371624,
+        "roi_mean_uniform_relative": 7.73266889154911,
+        "crop_mean_relative": 84.76847689598799
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 81065,
+      "query_index": 0,
+      "candidates": 4,
+      "ms": {
+        "roi_mean_uniform_relative": 7.813974749296904,
+        "crop_mean_relative": 21.06152381747961,
+        "roi_tile_mean_relative": 18.560058902949095,
+        "crop_tight_mean_relative": 10.85531897842884
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 245953,
+      "query_index": 0,
+      "candidates": 3,
+      "ms": {
+        "crop_tight_mean_relative": 8.99199303239584,
+        "roi_mean_uniform_relative": 8.043163921684027,
+        "crop_mean_relative": 15.927767846733332,
+        "roi_tile_mean_relative": 19.40074423328042
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 493504,
+      "query_index": 1,
+      "candidates": 9,
+      "ms": {
+        "roi_mean_uniform_relative": 7.225506007671356,
+        "crop_tight_mean_relative": 20.442457869648933,
+        "roi_tile_mean_relative": 17.970131244510412,
+        "crop_mean_relative": 39.74794503301382
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 6051,
+      "query_index": 8,
+      "candidates": 7,
+      "ms": {
+        "roi_mean_uniform_relative": 7.693744730204344,
+        "crop_tight_mean_relative": 18.37440486997366,
+        "crop_mean_relative": 37.18758933246136,
+        "roi_tile_mean_relative": 19.8601889424026
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 94459,
+      "query_index": 2,
+      "candidates": 17,
+      "ms": {
+        "roi_mean_uniform_relative": 8.508109953254461,
+        "crop_mean_relative": 75.01577166840434,
+        "roi_tile_mean_relative": 22.510109934955835,
+        "crop_tight_mean_relative": 37.758012767881155
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 313164,
+      "query_index": 11,
+      "candidates": 26,
+      "ms": {
+        "crop_tight_mean_relative": 57.41231283172965,
+        "roi_tile_mean_relative": 20.332155749201775,
+        "crop_mean_relative": 121.15432089194655,
+        "roi_mean_uniform_relative": 7.849637418985367
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 346712,
+      "query_index": 5,
+      "candidates": 5,
+      "ms": {
+        "roi_mean_uniform_relative": 7.593958172947168,
+        "roi_tile_mean_relative": 19.325430039316416,
+        "crop_mean_relative": 26.017602067440748,
+        "crop_tight_mean_relative": 13.025440275669098
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 163828,
+      "query_index": 1,
+      "candidates": 8,
+      "ms": {
+        "crop_mean_relative": 39.510450791567564,
+        "roi_tile_mean_relative": 19.543170928955078,
+        "crop_tight_mean_relative": 19.864242989569902,
+        "roi_mean_uniform_relative": 7.822396699339151
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 243839,
+      "query_index": 5,
+      "candidates": 8,
+      "ms": {
+        "crop_mean_relative": 37.14728308841586,
+        "roi_mean_uniform_relative": 7.499881088733673,
+        "crop_tight_mean_relative": 19.102903082966805,
+        "roi_tile_mean_relative": 18.7763930298388
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 260010,
+      "query_index": 6,
+      "candidates": 7,
+      "ms": {
+        "crop_mean_relative": 33.96029910072684,
+        "roi_tile_mean_relative": 18.344650976359844,
+        "roi_mean_uniform_relative": 7.708138786256313,
+        "crop_tight_mean_relative": 16.888974234461784
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 307242,
+      "query_index": 0,
+      "candidates": 6,
+      "ms": {
+        "crop_mean_relative": 30.99791891872883,
+        "roi_tile_mean_relative": 18.72590882703662,
+        "roi_mean_uniform_relative": 7.513937074691057,
+        "crop_tight_mean_relative": 15.770751982927322
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 553498,
+      "query_index": 3,
+      "candidates": 6,
+      "ms": {
+        "crop_mean_relative": 29.842707328498363,
+        "crop_tight_mean_relative": 15.019311103969812,
+        "roi_mean_uniform_relative": 7.6895831152796745,
+        "roi_tile_mean_relative": 19.13355989381671
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 86869,
+      "query_index": 0,
+      "candidates": 3,
+      "ms": {
+        "roi_tile_mean_relative": 16.35603467002511,
+        "crop_mean_relative": 18.829488661140203,
+        "roi_mean_uniform_relative": 7.713108789175749,
+        "crop_tight_mean_relative": 10.281612165272236
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 279762,
+      "query_index": 1,
+      "candidates": 9,
+      "ms": {
+        "crop_mean_relative": 43.47698017954826,
+        "crop_tight_mean_relative": 21.829992067068815,
+        "roi_tile_mean_relative": 20.225562155246735,
+        "roi_mean_uniform_relative": 7.944581098854542
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 177516,
+      "query_index": 3,
+      "candidates": 5,
+      "ms": {
+        "roi_mean_uniform_relative": 8.177483920007944,
+        "roi_tile_mean_relative": 20.354207139462233,
+        "crop_tight_mean_relative": 13.666147831827402,
+        "crop_mean_relative": 26.861449237912893
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 23967,
+      "query_index": 4,
+      "candidates": 4,
+      "ms": {
+        "roi_mean_uniform_relative": 8.04004305973649,
+        "roi_tile_mean_relative": 18.381995614618063,
+        "crop_mean_relative": 25.555180851370096,
+        "crop_tight_mean_relative": 13.182799331843853
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 21206,
+      "query_index": 0,
+      "candidates": 5,
+      "ms": {
+        "crop_mean_relative": 26.25764301046729,
+        "crop_tight_mean_relative": 13.103460893034935,
+        "roi_mean_uniform_relative": 7.710934150964022,
+        "roi_tile_mean_relative": 18.299248069524765
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 516791,
+      "query_index": 5,
+      "candidates": 5,
+      "ms": {
+        "crop_mean_relative": 24.537823162972927,
+        "roi_tile_mean_relative": 20.236005075275898,
+        "crop_tight_mean_relative": 12.59291497990489,
+        "roi_mean_uniform_relative": 7.545605301856995
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 177658,
+      "query_index": 6,
+      "candidates": 27,
+      "ms": {
+        "crop_tight_mean_relative": 58.97971196100116,
+        "roi_tile_mean_relative": 20.295544061809778,
+        "crop_mean_relative": 123.84220398962498,
+        "roi_mean_uniform_relative": 7.976459339261055
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 388421,
+      "query_index": 0,
+      "candidates": 6,
+      "ms": {
+        "crop_mean_relative": 38.00953784957528,
+        "roi_mean_uniform_relative": 8.068700786679983,
+        "crop_tight_mean_relative": 18.002048134803772,
+        "roi_tile_mean_relative": 20.33583912998438
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 438429,
+      "query_index": 1,
+      "candidates": 2,
+      "ms": {
+        "crop_mean_relative": 10.996242053806782,
+        "roi_tile_mean_relative": 16.980591230094433,
+        "roi_mean_uniform_relative": 7.185893133282661,
+        "crop_tight_mean_relative": 7.531975861638784
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 62348,
+      "query_index": 5,
+      "candidates": 22,
+      "ms": {
+        "crop_mean_relative": 100.96021555364132,
+        "roi_mean_uniform_relative": 7.622112054377794,
+        "crop_tight_mean_relative": 49.500659108161926,
+        "roi_tile_mean_relative": 20.549561828374863
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 180559,
+      "query_index": 0,
+      "candidates": 5,
+      "ms": {
+        "crop_tight_mean_relative": 12.671502772718668,
+        "crop_mean_relative": 24.338606279343367,
+        "roi_mean_uniform_relative": 7.508567068725824,
+        "roi_tile_mean_relative": 16.887078061699867
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 285307,
+      "query_index": 5,
+      "candidates": 3,
+      "ms": {
+        "roi_tile_mean_relative": 15.862870030105114,
+        "roi_mean_uniform_relative": 7.476664148271084,
+        "crop_tight_mean_relative": 9.67571185901761,
+        "crop_mean_relative": 17.63720577582717
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 247818,
+      "query_index": 4,
+      "candidates": 6,
+      "ms": {
+        "crop_mean_relative": 29.789347667247057,
+        "roi_tile_mean_relative": 17.90707977488637,
+        "crop_tight_mean_relative": 15.048363711684942,
+        "roi_mean_uniform_relative": 7.398804184049368
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 578805,
+      "query_index": 8,
+      "candidates": 14,
+      "ms": {
+        "crop_tight_mean_relative": 31.342317815870047,
+        "crop_mean_relative": 63.23398509994149,
+        "roi_mean_uniform_relative": 7.712340913712978,
+        "roi_tile_mean_relative": 20.195084158331156
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 186131,
+      "query_index": 1,
+      "candidates": 14,
+      "ms": {
+        "crop_mean_relative": 62.30165623128414,
+        "roi_mean_uniform_relative": 7.706629112362862,
+        "roi_tile_mean_relative": 18.621568102389574,
+        "crop_tight_mean_relative": 31.2844249419868
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 322445,
+      "query_index": 2,
+      "candidates": 7,
+      "ms": {
+        "crop_tight_mean_relative": 18.571759574115276,
+        "roi_tile_mean_relative": 20.39146376773715,
+        "roi_mean_uniform_relative": 8.021845947951078,
+        "crop_mean_relative": 37.88625728338957
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 150614,
+      "query_index": 0,
+      "candidates": 4,
+      "ms": {
+        "roi_tile_mean_relative": 19.84383398666978,
+        "crop_tight_mean_relative": 12.010923121124506,
+        "roi_mean_uniform_relative": 8.29732185229659,
+        "crop_mean_relative": 23.512177169322968
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 563617,
+      "query_index": 3,
+      "candidates": 10,
+      "ms": {
+        "crop_tight_mean_relative": 25.479826144874096,
+        "crop_mean_relative": 50.72122672572732,
+        "roi_tile_mean_relative": 18.01985315978527,
+        "roi_mean_uniform_relative": 7.55769619718194
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 240339,
+      "query_index": 1,
+      "candidates": 5,
+      "ms": {
+        "crop_mean_relative": 25.56241536512971,
+        "crop_tight_mean_relative": 13.1478370167315,
+        "roi_tile_mean_relative": 17.72464904934168,
+        "roi_mean_uniform_relative": 7.507815957069397
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 515053,
+      "query_index": 3,
+      "candidates": 11,
+      "ms": {
+        "crop_mean_relative": 52.81683290377259,
+        "crop_tight_mean_relative": 26.43106086179614,
+        "roi_tile_mean_relative": 18.761407118290663,
+        "roi_mean_uniform_relative": 7.544388063251972
+      },
+      "agreement": {
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 511642,
+      "query_index": 4,
+      "candidates": 4,
+      "ms": {
+        "roi_mean_uniform_relative": 7.546056993305683,
+        "crop_tight_mean_relative": 10.599637869745493,
+        "roi_tile_mean_relative": 17.762640956789255,
+        "crop_mean_relative": 20.226661581546068
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 236036,
+      "query_index": 2,
+      "candidates": 9,
+      "ms": {
+        "crop_tight_mean_relative": 22.62074500322342,
+        "crop_mean_relative": 44.922925997525454,
+        "roi_tile_mean_relative": 18.762268126010895,
+        "roi_mean_uniform_relative": 7.565814070403576
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 113152,
+      "query_index": 1,
+      "candidates": 4,
+      "ms": {
+        "roi_tile_mean_relative": 17.086570151150227,
+        "roi_mean_uniform_relative": 7.263659033924341,
+        "crop_mean_relative": 19.50012380257249,
+        "crop_tight_mean_relative": 10.352510027587414
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 127543,
+      "query_index": 1,
+      "candidates": 2,
+      "ms": {
+        "roi_mean_uniform_relative": 7.548104971647263,
+        "crop_mean_relative": 11.255526915192604,
+        "crop_tight_mean_relative": 7.671066094189882,
+        "roi_tile_mean_relative": 17.64850877225399
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 177917,
+      "query_index": 0,
+      "candidates": 17,
+      "ms": {
+        "crop_tight_mean_relative": 36.35129611939192,
+        "roi_tile_mean_relative": 21.207958925515413,
+        "roi_mean_uniform_relative": 7.987009827047586,
+        "crop_mean_relative": 73.10921000316739
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 325891,
+      "query_index": 2,
+      "candidates": 16,
+      "ms": {
+        "roi_tile_mean_relative": 20.960114896297455,
+        "crop_tight_mean_relative": 36.78823076188564,
+        "roi_mean_uniform_relative": 7.726054172962904,
+        "crop_mean_relative": 72.74317694827914
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 325806,
+      "query_index": 0,
+      "candidates": 22,
+      "ms": {
+        "crop_tight_mean_relative": 46.76397377625108,
+        "roi_tile_mean_relative": 21.75734005868435,
+        "roi_mean_uniform_relative": 8.061106782406569,
+        "crop_mean_relative": 94.93775386363268
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 270369,
+      "query_index": 3,
+      "candidates": 19,
+      "ms": {
+        "crop_tight_mean_relative": 43.0804961360991,
+        "roi_mean_uniform_relative": 7.750113029032946,
+        "crop_mean_relative": 84.22506600618362,
+        "roi_tile_mean_relative": 21.693069953471422
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 261381,
+      "query_index": 10,
+      "candidates": 11,
+      "ms": {
+        "roi_tile_mean_relative": 18.75139120966196,
+        "crop_mean_relative": 50.731868017464876,
+        "crop_tight_mean_relative": 25.657060090452433,
+        "roi_mean_uniform_relative": 7.3112137615680695
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 93581,
+      "query_index": 5,
+      "candidates": 3,
+      "ms": {
+        "roi_mean_uniform_relative": 7.780955173075199,
+        "roi_tile_mean_relative": 17.403129022568464,
+        "crop_mean_relative": 17.608451191335917,
+        "crop_tight_mean_relative": 9.713646955788136
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    },
+    {
+      "image_id": 181711,
+      "query_index": 2,
+      "candidates": 31,
+      "ms": {
+        "roi_mean_uniform_relative": 8.545239921659231,
+        "crop_tight_mean_relative": 65.30537968501449,
+        "roi_tile_mean_relative": 20.652548875659704,
+        "crop_mean_relative": 140.17591858282685
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 381961,
+      "query_index": 2,
+      "candidates": 3,
+      "ms": {
+        "roi_tile_mean_relative": 17.72709796205163,
+        "crop_tight_mean_relative": 9.64147923514247,
+        "crop_mean_relative": 16.5216033346951,
+        "roi_mean_uniform_relative": 7.602186873555183
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 475007,
+      "query_index": 5,
+      "candidates": 9,
+      "ms": {
+        "crop_tight_mean_relative": 20.36451082676649,
+        "roi_tile_mean_relative": 18.895789980888367,
+        "crop_mean_relative": 40.02481373026967,
+        "roi_mean_uniform_relative": 7.493996061384678
+      },
+      "agreement": {
+        "crop_tight_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 494032,
+      "query_index": 0,
+      "candidates": 7,
+      "ms": {
+        "roi_mean_uniform_relative": 8.283224888145924,
+        "crop_tight_mean_relative": 17.001102212816477,
+        "crop_mean_relative": 33.97752810269594,
+        "roi_tile_mean_relative": 21.562084089964628
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true
+      }
+    },
+    {
+      "image_id": 194758,
+      "query_index": 2,
+      "candidates": 5,
+      "ms": {
+        "roi_tile_mean_relative": 18.284386955201626,
+        "crop_mean_relative": 25.567718781530857,
+        "crop_tight_mean_relative": 12.99853203818202,
+        "roi_mean_uniform_relative": 7.715144660323858
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "crop_mean_relative": true,
+        "crop_tight_mean_relative": true,
+        "roi_mean_uniform_relative": true
+      }
+    },
+    {
+      "image_id": 480576,
+      "query_index": 6,
+      "candidates": 16,
+      "ms": {
+        "roi_tile_mean_relative": 17.831120174378157,
+        "roi_mean_uniform_relative": 7.509372662752867,
+        "crop_tight_mean_relative": 36.29807010293007,
+        "crop_mean_relative": 72.72264687344432
+      },
+      "agreement": {
+        "roi_tile_mean_relative": true,
+        "roi_mean_uniform_relative": true,
+        "crop_tight_mean_relative": true,
+        "crop_mean_relative": true
+      }
+    },
+    {
+      "image_id": 453002,
+      "query_index": 6,
+      "candidates": 7,
+      "ms": {
+        "roi_mean_uniform_relative": 7.605600170791149,
+        "crop_mean_relative": 38.55304606258869,
+        "roi_tile_mean_relative": 18.18829495459795,
+        "crop_tight_mean_relative": 18.211491871625185
+      },
+      "agreement": {
+        "roi_mean_uniform_relative": true,
+        "crop_mean_relative": true,
+        "roi_tile_mean_relative": true,
+        "crop_tight_mean_relative": true
+      }
+    }
+  ]
+}

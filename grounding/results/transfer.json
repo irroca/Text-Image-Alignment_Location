@@ -1,0 +1,381 @@
+{
+  "trained_on": "RefCOCO train subset",
+  "seeds": [
+    17,
+    42,
+    91
+  ],
+  "tests": {
+    "testA": {
+      "queries": 5726,
+      "same_original_text_and_target": 734,
+      "images": 750,
+      "metrics": {
+        "tight": {
+          "exact": 58.47013622074747,
+          "iou50": 59.62277331470486,
+          "same_category_only": 69.05344044708347,
+          "same_category_pair_both": 33.91121985319818,
+          "pairs": 14305,
+          "spatial_exact": 20.0,
+          "spatial_queries": 20,
+          "nonspatial_exact": 58.60497721696459,
+          "competing_queries": 5726,
+          "small_exact": 43.103448275862064,
+          "small_queries": 58,
+          "larger_exact": 58.62738179251941,
+          "seeds_exact": [
+            58.47013622074747
+          ]
+        },
+        "tight_rule": {
+          "exact": 58.522528815927345,
+          "iou50": 59.69263010827803,
+          "same_category_only": 69.33286762137618,
+          "same_category_pair_both": 34.02306885704299,
+          "pairs": 14305,
+          "spatial_exact": 35.0,
+          "spatial_queries": 20,
+          "nonspatial_exact": 58.60497721696459,
+          "competing_queries": 5726,
+          "small_exact": 43.103448275862064,
+          "small_queries": 58,
+          "larger_exact": 58.6803105151729,
+          "seeds_exact": [
+            58.522528815927345
+          ]
+        },
+        "geometry_only": {
+          "exact": 37.12306438467808,
+          "iou50": 38.106880894166956,
+          "same_category_only": 42.79310746303411,
+          "same_category_pair_both": 6.657345916346267,
+          "pairs": 14305,
+          "spatial_exact": 46.666666666666664,
+          "spatial_queries": 20,
+          "nonspatial_exact": 37.08961327257857,
+          "competing_queries": 5726,
+          "small_exact": 7.471264367816093,
+          "small_queries": 58,
+          "larger_exact": 37.42648788520348,
+          "seeds_exact": [
+            37.05902899056933,
+            37.216206776108976,
+            37.09395738735592
+          ]
+        },
+        "roi_mean_appearance": {
+          "exact": 62.95261380835952,
+          "iou50": 64.22750029106997,
+          "same_category_only": 66.55606007684247,
+          "same_category_pair_both": 33.08167307468251,
+          "pairs": 14305,
+          "spatial_exact": 55.00000000000001,
+          "spatial_queries": 20,
+          "nonspatial_exact": 62.980488374810136,
+          "competing_queries": 5726,
+          "small_exact": 35.63218390804598,
+          "small_queries": 58,
+          "larger_exact": 63.23218066337333,
+          "seeds_exact": [
+            63.62207474676912,
+            62.88857841425079,
+            62.34718826405869
+          ]
+        },
+        "roi_mean_absolute": {
+          "exact": 62.04447549190826,
+          "iou50": 63.19129118640121,
+          "same_category_only": 65.0716032134125,
+          "same_category_pair_both": 32.46650355353606,
+          "pairs": 14305,
+          "spatial_exact": 55.00000000000001,
+          "spatial_queries": 20,
+          "nonspatial_exact": 62.06916695875686,
+          "competing_queries": 5726,
+          "small_exact": 35.05747126436782,
+          "small_queries": 58,
+          "larger_exact": 62.3206304398965,
+          "seeds_exact": [
+            61.473978344393984,
+            62.207474676912334,
+            62.45197345441844
+          ]
+        },
+        "roi_mean_uniform_relative": {
+          "exact": 62.195831877983466,
+          "iou50": 63.33682617301199,
+          "same_category_only": 65.6304575619979,
+          "same_category_pair_both": 32.82069206571129,
+          "pairs": 14305,
+          "spatial_exact": 50.0,
+          "spatial_queries": 20,
+          "nonspatial_exact": 62.23857927327959,
+          "competing_queries": 5726,
+          "small_exact": 31.03448275862069,
+          "small_queries": 58,
+          "larger_exact": 62.5147024229593,
+          "seeds_exact": [
+            61.473978344393984,
+            62.19001047851903,
+            62.92350681103738
+          ]
+        },
+        "roi_mean_relative": {
+          "exact": 62.999185004074974,
+          "iou50": 64.07032250553033,
+          "same_category_only": 66.31156129933636,
+          "same_category_pair_both": 33.943842479319585,
+          "pairs": 14305,
+          "spatial_exact": 51.66666666666667,
+          "spatial_queries": 20,
+          "nonspatial_exact": 63.03890641430073,
+          "competing_queries": 5726,
+          "small_exact": 29.310344827586203,
+          "small_queries": 58,
+          "larger_exact": 63.34391907786403,
+          "seeds_exact": [
+            62.521830247991616,
+            62.66154383513797,
+            63.81418092909536
+          ]
+        },
+        "crop_tight_mean_relative": {
+          "exact": 68.69833507975316,
+          "iou50": 69.79857957853068,
+          "same_category_only": 72.01653277447897,
+          "same_category_pair_both": 43.28090411278107,
+          "pairs": 14305,
+          "spatial_exact": 50.0,
+          "spatial_queries": 20,
+          "nonspatial_exact": 68.76387428437901,
+          "competing_queries": 5726,
+          "small_exact": 33.33333333333333,
+          "small_queries": 58,
+          "larger_exact": 69.06022112444131,
+          "seeds_exact": [
+            68.65176388403772,
+            68.1802305274188,
+            69.263010827803
+          ]
+        }
+      },
+      "paired": {
+        "roi_mean_uniform_relative vs crop_tight_mean_relative": {
+          "pp": -6.502503201769707,
+          "ci95_pp": [
+            -7.865271340178238,
+            -5.238710720743385
+          ]
+        },
+        "roi_mean_absolute vs roi_mean_appearance": {
+          "pp": -0.9081383164512751,
+          "ci95_pp": [
+            -1.8384737371824715,
+            0.02871636345314594
+          ]
+        },
+        "roi_mean_relative vs roi_mean_absolute": {
+          "pp": 0.954709512166725,
+          "ci95_pp": [
+            0.3476265493462863,
+            1.572002839957025
+          ]
+        },
+        "roi_mean_uniform_relative vs roi_mean_appearance": {
+          "pp": -0.7567819303760626,
+          "ci95_pp": [
+            -1.7744485537377155,
+            0.26140736660944536
+          ]
+        }
+      }
+    },
+    "testB": {
+      "queries": 4889,
+      "same_original_text_and_target": 307,
+      "images": 750,
+      "metrics": {
+        "tight": {
+          "exact": 51.78973205154428,
+          "iou50": 53.44651257925956,
+          "same_category_only": 58.80548169359787,
+          "same_category_pair_both": 24.345072449860858,
+          "pairs": 10421,
+          "spatial_exact": 28.71287128712871,
+          "spatial_queries": 101,
+          "nonspatial_exact": 52.276524644945695,
+          "competing_queries": 4889,
+          "small_exact": 40.51724137931034,
+          "small_queries": 116,
+          "larger_exact": 52.063691598575325,
+          "seeds_exact": [
+            51.78973205154428
+          ]
+        },
+        "tight_rule": {
+          "exact": 53.3237880957251,
+          "iou50": 55.00102270402946,
+          "same_category_only": 60.687257107793,
+          "same_category_pair_both": 25.842049707321753,
+          "pairs": 10421,
+          "spatial_exact": 64.35643564356435,
+          "spatial_queries": 101,
+          "nonspatial_exact": 53.09106098579783,
+          "competing_queries": 4889,
+          "small_exact": 40.51724137931034,
+          "small_queries": 116,
+          "larger_exact": 53.63503037921643,
+          "seeds_exact": [
+            53.3237880957251
+          ]
+        },
+        "geometry_only": {
+          "exact": 32.808345264880344,
+          "iou50": 34.315129201609054,
+          "same_category_only": 44.56262357673689,
+          "same_category_pair_both": 6.528484150593354,
+          "pairs": 10421,
+          "spatial_exact": 53.135313531353134,
+          "spatial_queries": 101,
+          "nonspatial_exact": 32.379560011138956,
+          "competing_queries": 4889,
+          "small_exact": 17.52873563218391,
+          "small_queries": 116,
+          "larger_exact": 33.1796913192262,
+          "seeds_exact": [
+            32.86970750664758,
+            32.82879934546942,
+            32.726528942524034
+          ]
+        },
+        "roi_mean_appearance": {
+          "exact": 48.578441399059116,
+          "iou50": 50.153405604418076,
+          "same_category_only": 54.18967750732938,
+          "same_category_pair_both": 16.578703259444072,
+          "pairs": 10421,
+          "spatial_exact": 47.524752475247524,
+          "spatial_queries": 101,
+          "nonspatial_exact": 48.60066833751044,
+          "competing_queries": 4889,
+          "small_exact": 26.436781609195403,
+          "small_queries": 116,
+          "larger_exact": 49.116558418884,
+          "seeds_exact": [
+            48.66025772141542,
+            48.66025772141542,
+            48.414808754346495
+          ]
+        },
+        "roi_mean_absolute": {
+          "exact": 50.535215108747536,
+          "iou50": 52.110179314106496,
+          "same_category_only": 56.044180814072405,
+          "same_category_pair_both": 19.531075072769728,
+          "pairs": 10421,
+          "spatial_exact": 69.63696369636963,
+          "spatial_queries": 101,
+          "nonspatial_exact": 50.132275132275126,
+          "competing_queries": 4889,
+          "small_exact": 35.3448275862069,
+          "small_queries": 116,
+          "larger_exact": 50.90439276485789,
+          "seeds_exact": [
+            50.071589282061765,
+            50.93066066680303,
+            50.603395377377794
+          ]
+        },
+        "roi_mean_uniform_relative": {
+          "exact": 50.98520488170723,
+          "iou50": 52.614713301970404,
+          "same_category_only": 56.17372332446989,
+          "same_category_pair_both": 19.4703003550523,
+          "pairs": 10421,
+          "spatial_exact": 72.60726072607261,
+          "spatial_queries": 101,
+          "nonspatial_exact": 50.52910052910053,
+          "competing_queries": 4889,
+          "small_exact": 35.05747126436782,
+          "small_queries": 116,
+          "larger_exact": 51.372302535093226,
+          "seeds_exact": [
+            50.93066066680303,
+            51.01247698915934,
+            51.01247698915934
+          ]
+        },
+        "roi_mean_relative": {
+          "exact": 51.76927797095521,
+          "iou50": 53.494238767300736,
+          "same_category_only": 56.84870798390945,
+          "same_category_pair_both": 20.429901161116977,
+          "pairs": 10421,
+          "spatial_exact": 71.94719471947195,
+          "spatial_queries": 101,
+          "nonspatial_exact": 51.34363686995266,
+          "competing_queries": 4889,
+          "small_exact": 35.05747126436782,
+          "small_queries": 116,
+          "larger_exact": 52.17543124519869,
+          "seeds_exact": [
+            51.33974227858458,
+            52.05563509920229,
+            51.912456535078746
+          ]
+        },
+        "crop_tight_mean_relative": {
+          "exact": 55.29419785913956,
+          "iou50": 57.33960591804732,
+          "same_category_only": 60.71452921524511,
+          "same_category_pair_both": 24.652144707801554,
+          "pairs": 10421,
+          "spatial_exact": 70.29702970297029,
+          "spatial_queries": 101,
+          "nonspatial_exact": 54.97772208298524,
+          "competing_queries": 4889,
+          "small_exact": 39.6551724137931,
+          "small_queries": 116,
+          "larger_exact": 55.67427893009288,
+          "seeds_exact": [
+            55.59419104111271,
+            55.04193086520761,
+            55.246471671098384
+          ]
+        }
+      },
+      "paired": {
+        "roi_mean_uniform_relative vs crop_tight_mean_relative": {
+          "pp": -4.3089929774323315,
+          "ci95_pp": [
+            -5.641148017251184,
+            -2.9067680237929308
+          ]
+        },
+        "roi_mean_absolute vs roi_mean_appearance": {
+          "pp": 1.9567737096884166,
+          "ci95_pp": [
+            0.8619471265763852,
+            3.1279910576381074
+          ]
+        },
+        "roi_mean_relative vs roi_mean_absolute": {
+          "pp": 1.234062862207677,
+          "ci95_pp": [
+            0.5343074741379613,
+            1.9387341421535393
+          ]
+        },
+        "roi_mean_uniform_relative vs roi_mean_appearance": {
+          "pp": 2.4067634826481217,
+          "ci95_pp": [
+            1.1993194005514238,
+            3.631792911963344
+          ]
+        }
+      }
+    }
+  },
+  "seconds": 5.215927475132048
+}
