@@ -26,10 +26,7 @@ source .venv/bin/activate
 python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
 python -m pip install -r requirements.txt
 
-hf download google/siglip2-base-patch16-384 \
-  config.json model.safetensors preprocessor_config.json special_tokens_map.json \
-  tokenizer.json tokenizer.model tokenizer_config.json \
-  --revision f775b65a79762255128c981547af89addcfe0f88 --local-dir downloads/siglip2
+python -m grounding.download model
 
 mkdir -p data/demo
 curl -fL https://s3.amazonaws.com/images.cocodataset.org/train2017/000000009017.jpg \
@@ -42,7 +39,18 @@ python -m grounding.inference \
   --text 'bottom right donut'
 ```
 
-预期输出包含 `"candidate_index": 3`。索引从 0 开始，框格式为像素坐标 `[x1, y1, x2, y2]`。切换到 `grounding/results/heads/crop_tight_mean_relative-42` 可以用同一张图运行有监督紧裁剪。两个小头随仓库提供，演示只需下载冻结骨干和示例图片。
+预期输出包含 `"candidate_index": 3`。索引从 0 开始，框格式为像素坐标 `[x1, y1, x2, y2]`。切换到 `grounding/results/heads/crop_tight_mean_relative-42` 可以用同一张图运行有监督紧裁剪。仓库包含 [15 种配置 × 3 个种子的全部最佳权重和逐轮记录](grounding/results/heads)，演示只需下载冻结骨干和示例图片。
+
+## 克隆后复核实验
+
+安装依赖后，从仓库根目录执行以下命令。第一条离线校验实验产物，第二条下载固定版本的骨干、标注、评测图像以及训练用的 2,607 张 COCO 图片。重复运行会跳过校验通过的文件。
+
+```bash
+shasum -a 256 -c grounding/results/artifacts.sha256
+python -m grounding.download all
+```
+
+按[复现指南](grounding/README.md#从数据到结果)生成特征后，可直接用随仓库提供的权重复评全部配置。
 
 ## 代码入口
 

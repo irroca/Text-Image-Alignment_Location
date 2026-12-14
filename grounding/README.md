@@ -13,38 +13,9 @@
 | `ground_data/{val,testA,testB}.parquet` | 选名为 `refcoco_unc_{val,testA,testB}-*` 的三个分片，内含评测图像。[RefCOCO benchmark 固定版本](https://huggingface.co/datasets/jxu124/refcoco-benchmark/tree/2f2f892835bbf44b4db81f1c4ad6d46a3e9e4359/data) |
 | `ground_data/plus-{testA,testB}.parquet` | 分别取 `test-00000-of-00001-2b8e5d26906553b9.parquet` 和 `testB-00000-of-00001-4f1178d399f1874a.parquet`。前者的 split 字段为 testA。[RefCOCO+ 标注](https://huggingface.co/datasets/jxu124/refcocoplus/tree/12e20b0b6039fbf656e89e2f26597e84c1037847/data) |
 | `ground_data/coco.zip` | 从官方实例标注压缩包读取 `annotations/instances_train2017.json`。[COCO 标注](https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip) |
-| 训练图像 | 将 [COCO train2017](https://s3.amazonaws.com/images.cocodataset.org/zips/train2017.zip) 解压为 `data/train2017/*.jpg`，也可使用已有 COCO 图像。准备程序按仓库保存的 2,607 个 ID 取交集，并核对全部 ID；不同来源的图像压缩可能略有差异。[训练图像清单](results/train-image-ids.json) |
+| 训练图像 | 从 [COCO train2017](https://s3.amazonaws.com/images.cocodataset.org/zips/train2017.zip) 按[训练图像清单](results/train-image-ids.json)逐张取回 2,607 张图片，存入 `data/train2017/`。 |
 
-以下命令准备标注和包含验证、测试图像的分片。示例预测图片的来源是 [COCO train2017 的图 9017](https://s3.amazonaws.com/images.cocodataset.org/train2017/000000009017.jpg)。
-
-```bash
-mkdir -p ground_data
-curl -fL https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2017.zip -o ground_data/coco.zip
-python - <<'PYDATA'
-from pathlib import Path
-from shutil import copyfile
-from huggingface_hub import hf_hub_download
-
-sources = [
-    ("jxu124/refcoco", "9fba8200c5326e996f789191f095bd464ef1d09e", {
-        "train": "train-00000-of-00001-94431d5f4bd5b93f.parquet",
-    }),
-    ("jxu124/refcoco-benchmark", "2f2f892835bbf44b4db81f1c4ad6d46a3e9e4359", {
-        "val": "refcoco_unc_val-00000-of-00001-350dcb478fc06c10.parquet",
-        "testA": "refcoco_unc_testA-00000-of-00001-fb1cac930bec2ffc.parquet",
-        "testB": "refcoco_unc_testB-00000-of-00001-c2632bb854441e46.parquet",
-    }),
-    ("jxu124/refcocoplus", "12e20b0b6039fbf656e89e2f26597e84c1037847", {
-        "plus-testA": "test-00000-of-00001-2b8e5d26906553b9.parquet",
-        "plus-testB": "testB-00000-of-00001-4f1178d399f1874a.parquet",
-    }),
-]
-for repo, revision, names in sources:
-    for split, name in names.items():
-        path = hf_hub_download(repo, "data/" + name, repo_type="dataset", revision=revision)
-        copyfile(path, Path("ground_data") / (split + ".parquet"))
-PYDATA
-```
+在项目根目录执行 `python -m grounding.download all`。已下载骨干时可用 `python -m grounding.download data`。脚本按[原实验输入哈希](results/public.sha256)验证文件，默认并行下载 6 个文件，可用 `--workers 2` 调低并发。中断后重新运行同一命令。若已有文件与原始哈希不同，脚本会报告路径并保留已有文件。
 
 ## 从数据到结果
 
@@ -63,19 +34,27 @@ do
   "$py" -m grounding.tiles --model downloads/siglip2 --data "$data" --out "$run/cache" --split "$split"
 done
 
+# 直接复评归档的 45 组权重
+models=grounding/results/heads
+"$py" -m grounding.evaluate --extension --data "$data" --cache "$run/cache" \
+  --models "$models" --out "$run/evaluation"
+"$py" -m grounding.transfer --data "$data" --cache "$run/cache" --model downloads/siglip2 \
+  --models "$models" --metrics "$run/evaluation/metrics.json" --out "$run/evaluation"
+"$py" -m grounding.benchmark --data "$data" --cache "$run/cache" --model downloads/siglip2 \
+  --models "$models" --out "$run/evaluation/latency.json"
+"$py" -m grounding.audit --data "$data" --cache "$run/cache" --out "$run/evaluation"
+```
+
+### 从头训练
+
+完成上面的特征提取后，在同一终端运行以下命令。训练结束后，将上方的 `models` 设为 `"$run/models"` 并重新执行评测、迁移、计时及复核命令。
+
+```bash
 "$py" -m grounding.experiment --data "$data" --cache "$run/cache" --out "$run/models" \
   --seeds 17 42 91 --epochs 7 --variants geometry_only roi_appearance roi_absolute \
   roi_absolute_distill roi_relative roi_relative_distill roi_mean_relative \
   roi_uniform_relative crop_relative roi_mean_appearance roi_mean_absolute \
   roi_mean_uniform_relative crop_tight_mean_relative crop_mean_relative roi_tile_mean_relative
-
-"$py" -m grounding.evaluate --extension --data "$data" --cache "$run/cache" \
-  --models "$run/models" --out "$run/evaluation"
-"$py" -m grounding.transfer --data "$data" --cache "$run/cache" --model downloads/siglip2 \
-  --models "$run/models" --metrics "$run/evaluation/metrics.json" --out "$run/evaluation"
-"$py" -m grounding.benchmark --data "$data" --cache "$run/cache" --model downloads/siglip2 \
-  --models "$run/models" --out "$run/evaluation/latency.json"
-"$py" -m grounding.audit --data "$data" --cache "$run/cache" --out "$run/evaluation"
 ```
 
 训练使用每步 24 张图及其全部表达和候选。AdamW 学习率为 0.0008，权重衰减 0.01，梯度范数上限 2.0。三种种子分别保留验证 Exact@1 最高的轮次。主整图方案和主裁剪方案在各自家族内按三种子平均验证分数选择。零样本位置规则强度同样在验证集选择。训练脚本在同一进程内复用冻结特征，小头权重可迁移到单图推理入口。
@@ -90,4 +69,4 @@ done
 | [checks.json](results/checks.json) | 独立的实例命中、IoU、成对统计复核和计时 |
 | [示例图](results/cases.jpg) | 同图位置区分成功例与外观细节失败例 |
 
-`results` 中四份 `*pred-*.npz` 按各自清单的图像、表达顺序保存零起始的候选行号；每种方法的第一个维度为种子，零样本方法只有一行。首轮验证与评测的留档为 [first_round.json](results/first_round.json)。两份种子 42 的[演示小头](results/heads)适用于仓库首页的预测命令。
+`results` 中六份预测文件 按各自清单的图像、表达顺序保存零起始的候选行号；每种方法的第一个维度为种子，零样本方法只有一行。首轮验证与评测的留档为 [first_round.json](results/first_round.json)。首轮逐样本预测保存在 `first-round-pred-testA.npz` 和 `first-round-pred-testB.npz`。每个[训练目录](results/heads)包含最佳权重 `best.pt` 和记录七轮验证分数的 `fit.json`。另见[原始运行日志](results/logs)、[训练环境版本](results/environment.txt)和[实验产物校验清单](results/artifacts.sha256)。

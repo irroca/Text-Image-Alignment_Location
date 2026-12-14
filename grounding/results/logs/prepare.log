@@ -1,0 +1,4 @@
+train 2607 images 18373 queries 25807 candidates 0 missing targets
+val 1500 images 10834 queries 15194 candidates 0 missing targets
+testA 750 images 5657 queries 8757 candidates 0 missing targets
+testB 750 images 5095 queries 5589 candidates 0 missing targets

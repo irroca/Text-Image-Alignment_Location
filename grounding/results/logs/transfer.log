@@ -1,0 +1,2 @@
+testA {'tight': 58.47, 'tight_rule': 58.52, 'geometry_only': 37.12, 'roi_mean_appearance': 62.95, 'roi_mean_absolute': 62.04, 'roi_mean_uniform_relative': 62.2, 'roi_mean_relative': 63.0, 'crop_tight_mean_relative': 68.7}
+testB {'tight': 51.79, 'tight_rule': 53.32, 'geometry_only': 32.81, 'roi_mean_appearance': 48.58, 'roi_mean_absolute': 50.54, 'roi_mean_uniform_relative': 50.99, 'roi_mean_relative': 51.77, 'crop_tight_mean_relative': 55.29}
